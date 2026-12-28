@@ -1,0 +1,17 @@
+# Major Platforms
+
+- [ ] [[AirBnB]]
+- [ ] [[Amazon Lambda]]
+- [ ] [[Apple AirTags]]
+- [ ] [[ChatGPT]]
+- [ ] [[Cloudflare]]
+- [ ] [[Google Docs]]
+- [ ] [[Instagram]]
+- [ ] [[Meta]]
+- [ ] [[Real Time Presence Platform]]
+- [ ] [[Slack]]
+- [ ] [[Spotify]]
+- [ ] [[Twitter]]
+- [ ] [[Uber]]
+- [ ] [[WhatsApp]]
+- [ ] [[YouTube]]
